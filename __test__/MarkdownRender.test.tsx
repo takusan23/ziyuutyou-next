@@ -1,23 +1,22 @@
-import { afterEach, beforeAll, describe, expect, test, vi } from 'vitest'
+import { afterEach, describe, expect, test, vi } from 'vitest'
 import { cleanup, render, screen } from '@testing-library/react'
 import MarkdownRender from '../components/markdownrender/MarkdownRender'
 import { act, Suspense } from 'react'
 
+// next/font がエラーになるのでモック
+vi.mock('next/font/local', () => {
+    return {
+        default: () => ({ className: '', style: { fontFamily: '' }, variable: '' })
+    }
+})
+
+// 前回の render() 結果が消えるように
+afterEach(() => {
+    cleanup()
+});
+
 /** npm run test で実行できます */
 describe('<MarkdownRender /> のテスト', () => {
-
-    // テスト実行で一回だけ
-    beforeAll(() => {
-        // next/font がエラーになるのでモック
-        vi.mock('next/font/local', () => ({
-            default: () => ({ className: '', style: { fontFamily: '' }, variable: '' })
-        }))
-    })
-
-    // 前回の render() 結果が消えるように
-    afterEach(() => {
-        cleanup()
-    });
 
     test('文字が描画できる', async () => {
         // よく分からないですが、act() + <Suspense> で async function もテストできた
@@ -339,6 +338,7 @@ describe('<MarkdownRender /> のテスト', () => {
     })
 
     test('コードブロックが描画出来る', async () => {
+        // TODO environment: jsdom だと new Blob が正しく動かず TypeError: (intermediate value).stream is not a function で失敗し、このテストは失敗する
         await act(async () => {
             render(
                 <Suspense>
