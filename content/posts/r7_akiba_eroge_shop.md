@@ -94,16 +94,11 @@ tags:
     - [https://www.lashinbang.com/store/196/](https://www.lashinbang.com/store/196/)
     - 秋葉原店新館ののれんかかってたコーナーが全部こっちに来てそう
     - 中古だけです。3 階。エロゲコーナーは奥で真ん中の列
+        - `CD`コーナーはレジの近くで、エレベーター側の棚だったと思います。
+        - `らしんばん秋葉原店新館`は`AKIBA Flags`になって多分エロゲ関連のは置いてないのでバッサリ消します
     - 21:00 まで
     - エレベーターのみ。2基あります。
     - 支払いは現金のみ
-- [らしんばん秋葉原店新館](#らしんばん秋葉原店新館)
-    - [https://www.lashinbang.com/store/13/](https://www.lashinbang.com/store/13/)
-    - ~~中古だけです 2 階にのれんが掛かっているエリアがありそこです~~→エロゲ本体は`DEPP BASE`の方に移転しました。
-    - CD は CD コーナーにあります
-        - レジの近く
-    - 21:00 まで
-    - 上下エスカレーターと階段とエレベーターがあるはず？
 - まんだらけ
     - [まんだらけ コンプレックス](#まんだらけコンプレックス)
         - [https://www.mandarake.co.jp/dir/cmp/](https://www.mandarake.co.jp/dir/cmp/)
@@ -167,7 +162,7 @@ tags:
 
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d472.4611510920808!2d139.77076072483274!3d35.69877131792473!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188d1564c81fcb%3A0x1c517bb9b3d53627!2z44K944OV44Oe44OD44OXIEFLSUJB44Ki44Of44Ol44O844K644Oh44Oz44OI6aSoIOOCveODleODiOiyt-WPluOCq-OCpuODs-OCv-ODvA!5e0!3m2!1sja!2sus!4v1703693772406!5m2!1sja!2sus" width="80%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 
-ここです、今なら外にエロゲの広告があります！ここに掲載されることなんてあるんだ（？）
+ここです、~~今なら外にエロゲの広告があります！ここに掲載されることなんてあるんだ（？）~~
 
 ![ソフマップ_外1](https://oekakityou.negitoro.dev/resize/e3c72887-2aa4-4f2a-97cd-a93b25fce150.jpg)
 
@@ -182,6 +177,12 @@ tags:
 
 とりあえずここに来ると良いと思います。  
 新品・中古ともにいっぱいあります。CD とかのグッズとかもめっちゃ揃ってる。
+
+エスカレーターは上りだけあります！
+
+![ソフマップ_エスカレーター_1](https://oekakityou.negitoro.dev/resize/8a2ad5c6-e01e-4684-8b83-08d4f2d0ae13.jpg)
+
+![ソフマップ_エスカレーター_2](https://oekakityou.negitoro.dev/resize/d129d443-e7be-4cb4-a30d-307af79e4fec.jpg)
 
 廊下のところにあるやつ集
 
@@ -233,6 +234,16 @@ tags:
 ![ソフマップ_階段手前_8](https://oekakityou.negitoro.dev/resize/a80232bf-9281-42b1-bb14-ff11c368b397.jpg)
 
 ![ソフマップ_階段手前_9](https://oekakityou.negitoro.dev/resize/e6027ec4-8f50-4a1a-af17-6d2f28ff1e84.jpg)
+
+いちおうぼかした
+
+![ソフマップ_階段手前_10](https://oekakityou.negitoro.dev/resize/93484fe8-4693-4af1-9238-0e38cb7055c4.jpg)
+
+![ソフマップ_階段手前_11](https://oekakityou.negitoro.dev/resize/462ca3e9-d88e-4700-974e-3c82c3abbdf9.jpg)
+
+![ソフマップ_階段手前_12](https://oekakityou.negitoro.dev/resize/8ad85c5f-312b-4b02-aa88-4c89597d14e5.jpg)
+
+![ソフマップ_階段手前_13](https://oekakityou.negitoro.dev/original/8ad85c5f-312b-4b02-aa88-4c89597d14e5.jpg)
 
 イベントフロア（`6F 7F`）は多分階段しかない、です。  
 この手のイベントは抽選だと思ってたんですがどうやら購入者は参加できるタイプもあるみたい、
@@ -311,6 +322,8 @@ tags:
 
 ![トレーダー本店_階段_10](https://oekakityou.negitoro.dev/resize/41252463-bb2d-47bc-9ef3-3b73d89af326.jpg)
 
+![トレーダー本店_階段_11]()
+
 ![トレーダー本店_なか](https://oekakityou.negitoro.dev/resize/9695f9ee-bdea-439f-8077-a8666303e5b2.jpg)
 
 ![トレーダー本店_なか](https://oekakityou.negitoro.dev/resize/86fab377-db6b-40f0-9130-3a95a2cc7f9b.jpg)
@@ -319,7 +332,19 @@ tags:
 
 ![トレーダー本店_なか](https://oekakityou.negitoro.dev/resize/169d0ede-c9ca-425c-85c6-a128e0a8ee0c.jpg)
 
-![トレーダー本店_なか](https://oekakityou.negitoro.dev/resize/184ed11b-b82b-452b-a3db-a31edfb7e1bb.jpg)
+更新されるポップ
+
+![トレーダー本店_ポップ1](https://oekakityou.negitoro.dev/resize/184ed11b-b82b-452b-a3db-a31edfb7e1bb.jpg)
+
+![トレーダー本店_ポップ2](https://oekakityou.negitoro.dev/resize/146c275e-1583-4f8f-b559-f24f6ab0217b.jpg)
+
+![トレーダー本店_ポップ3](https://oekakityou.negitoro.dev/resize/16471d06-b892-4ad8-ae76-164935c41dc2.jpg)
+
+そのほかのポップ
+
+![トレーダー本店_ポップ](https://oekakityou.negitoro.dev/original/0bf1eb89-3336-4572-a01b-48ee4a074be8.jpg)
+
+![トレーダー本店_ポップ](https://oekakityou.negitoro.dev/original/12d26e80-56c0-442c-a991-86b5a6d89ee2.jpg)
 
 店舗予約する場合は、入口近くにある壁に予約券が並んでいるので、これをレジに持っていく。  
 前金あり、前金は現金のみ
@@ -353,6 +378,8 @@ tags:
 ![トレーダー2号店_かいだん_1](https://oekakityou.negitoro.dev/resize/53a57fd4-24b7-4769-95d6-e625b0858f19.jpg)
 
 ![トレーダー2号店_かいだん_2](https://oekakityou.negitoro.dev/resize/e3af8670-07f7-4390-867a-198ce0eed966.jpg)
+
+![トレーダー2号店_かいだん_3](https://oekakityou.negitoro.dev/resize/0636fd7b-6e51-4cba-a71b-c8e7028d4626.jpg)
 
 入って一番右側の棚は直近の新作タイトルが並べられてる？POP とかも用意してあっていい！  
 ~~（まだ開けてねえ～～って思いながら見てるあれ）~~
@@ -389,6 +416,8 @@ tags:
 
 ![駿河屋秋葉原本館6](https://oekakityou.negitoro.dev/resize/f29333a5-67da-4c5b-9b31-dc2c246a299b.jpg)
 
+![駿河屋秋葉原本館7](https://oekakityou.negitoro.dev/resize/623b53c7-a9ec-40fc-b2ed-fa78b0cbd9df.jpg)
+
 階段は外にあるし、7階まで上がるのはかなり疲れる、、特に暑い日はなかなか大変...~~日本橋はエスカレータあるやん、、~~
 
 タペストリーなんかも同じフロアにあります。  
@@ -404,6 +433,8 @@ tags:
 ![駿河屋秋葉原本館_エレベーター_3](https://oekakityou.negitoro.dev/resize/b8c1ed8a-4e8d-4eab-8c11-a4929065a42b.jpg)
 
 ![駿河屋秋葉原本館_エレベーター_4](https://oekakityou.negitoro.dev/resize/404b15a1-cb48-4592-a6d0-cad9b2c41529.jpg)
+
+![駿河屋秋葉原本館_エレベーター_5](https://oekakityou.negitoro.dev/resize/b05148e7-a51e-4ffb-8200-9f45560a09c1.jpg)
 
 店舗予約ですが、前金はないです。  
 多分会員証みたいなカードを作る必要があって、買い取りしない（免許証とか見せなくて良い）カードを発行してくれるはず。
@@ -444,32 +475,15 @@ https://takusan.negitoro.dev/posts/oosaka/
 
 ![らしんばんAKIBA_DEEP_BASE3](https://oekakityou.negitoro.dev/resize/09f683ec-f43c-451f-95dc-cf399a7cd3ef.jpg)
 
+（追記:2026-12-16）`らしんばん秋葉原店新館`は`らしんばん AKIBA Flags`に代わってから、エロゲ関連が多分ないのでこの記事から消しました。
+
 ちょっと遠い！かつてげっちゅ屋があったビルの、大通り挟んで向こう側にあるビルがそう。
 
 ビルの 3 階です。多分エレベーターしかありません。エレベーターに繋がる小道を通ってエレベーターを待ちます。（なんかたむろしててエレベーターまでたどり着けないことがあって1敗）  
-エロゲコーナーは奥のショーケースの方で、真ん中の通路です。
+エロゲコーナーは奥のショーケースの方で、真ん中の通路です。`CD`コーナーはレジ側でエレベーター側の棚にあるハズ。どういうわけか知りませんが、極稀にお宝CDというか、**豪華版についてるCD**とかが単品で売ってたりします？
 
 支払いは現金のみだそうです！品ぞろえは結構ありました！！  
 けっこう詰め込まれてた。
-
-## らしんばん秋葉原店新館
-
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d583.9071406234767!2d139.7701823463284!3d35.6994447983057!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c1dacbd172f%3A0x6abc12977417ce04!2z44KJ44GX44KT44Gw44KT56eL6JGJ5Y6f5bqX5paw6aSo!5e0!3m2!1sja!2sjp!4v1703690970066!5m2!1sja!2sjp" width="80%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-
-![らしんばん1](https://oekakityou.negitoro.dev/resize/2cfcf888-4ff9-48ca-b79f-8ca720af0240.jpg)
-
-![らしんばん2](https://oekakityou.negitoro.dev/resize/bf13706d-ec99-4ccf-b6c9-cab4a2617f91.jpg)
-
-~~中古のみの扱いです。2階の、のれんが掛かっているエリアがそこです。~~  
-~~品揃えも中ぐらいです。エロゲコーナーそんなに広くないので。。ただ他と比べて安いほうだと思います。  ~~
-
-先述の通り、エロゲコーナー含む大人向けコーナーは`らしんばんAKIBA DEEP BASE`に移転しています。
-
-CDコーナーは真ん中らへん、レジの近く  
-どういうわけか知りませんが、極稀にお宝CDというか、**豪華版についてるCD**とかが単品で売ってたりします（？？？）
-
-というわけで来ると`CD`コーナー毎回見に来ちゃう。  
-もう棚の半分もないくらいの規模でしたが、、
 
 ## まんだらけコンプレックス
 

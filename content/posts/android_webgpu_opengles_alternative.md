@@ -119,6 +119,12 @@ https://youtu.be/8PxuWdjESfg?t=692
 
 べつに大企業の名前引っ張ってこなくてもすばらしいのにね`WebGPU`
 
+# 追記:2026-12-16
+この記事を書いた時には存在しませんでしたが、`WebGPU`へ`動画の映像`とか`カメラの映像`を効率的に渡すことが出来そうな`GPUAndroidHardwareBufferUtil`が追加されたっぽいです！。  
+使ったことないので分からないんですが、`OpenGL ES`時代の`SurfaceTexture`に相当する気がします。
+
+https://cs.android.com/androidx/platform/frameworks/support/+/androidx-main:webgpu/webgpu/src/androidTest/java/androidx/webgpu/GPUHardwareBufferTest.kt
+
 # 先に感想
 ドパガキ向け（悪口すぎ）
 
