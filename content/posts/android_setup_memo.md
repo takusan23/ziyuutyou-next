@@ -110,7 +110,8 @@ tags:
 - VLC
 - Shizuku
     - ~~GitHub から APK ダウンロードしたほうが新しいかも~~
-    - フォーク版を使ってる thedjchi/Shizuku
+    - ~~フォーク版を使ってる thedjchi/Shizuku~~
+    - rushiranpise/Shizuku-Next つかってみてる
 - aShellYou
 - DeployGate
 - Play Console (リジェクトの時に通知くる)

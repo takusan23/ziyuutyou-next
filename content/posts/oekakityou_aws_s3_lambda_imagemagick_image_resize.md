@@ -89,6 +89,10 @@ magick: received nullptr for compressed img->data field `/tmp/imageYYbmgR/input.
 `ImageMagick`とか`UltraHDR`を最新バージョンのソースコードにしてビルドしなおしたら調子よくなりました。  
 書いた時点からバージョンが上がってたりする、けど！手順は変わってませんでした。（ついでに更新しました！）
 
+### 追記 2026-12-20 ↑これ私が完全に悪かった
+`マネジメントコンソール`で`S3`みたら普通に成功してた。何も調子悪くなかった。  
+ただ私が適当に作った`S3`にある写真表示アプリがぶっ壊れてただけだった。`NextContinuationToken`があればページネーションしないとだめだったんすね、、
+
 ### Lambda で ImageMagick を動かすためには
 いま`Node.js`で画像のリサイズをしたいなら`sharp`ってのが良いらしいんですが、  
 `UltraHDR`に対応していないので今回は`ImageMagick`にします。

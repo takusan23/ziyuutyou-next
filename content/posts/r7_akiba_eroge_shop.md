@@ -322,7 +322,7 @@ tags:
 
 ![トレーダー本店_階段_10](https://oekakityou.negitoro.dev/resize/41252463-bb2d-47bc-9ef3-3b73d89af326.jpg)
 
-![トレーダー本店_階段_11]()
+![トレーダー本店_階段_11](https://oekakityou.negitoro.dev/resize/5f847b24-34b4-42d2-8cfb-ab60dab5f97d.jpg)
 
 ![トレーダー本店_なか](https://oekakityou.negitoro.dev/resize/9695f9ee-bdea-439f-8077-a8666303e5b2.jpg)
 
